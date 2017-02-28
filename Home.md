@@ -11,7 +11,7 @@ Agrupa os principais handlers, é usado para acessar as configurações e resolu
 Esta seção abriga os recursos de manipulação de Requests e Responses, sendo também onde ficam os principais Controllers que serão estendidos pela aplicação.
 
 ### Route
-O namespace de rotas será usado para compor as rotas da sua aplicação. Ele consiste basicamente no mecanismo para incluir as rotas na lista de teste, o algoritmo de pesquisa (baseado em expressões regulares), facilitadores de sintaxe para criação otimizada de rotas e rotinas flexíveis de testes de transição entre rotas.
+O namespace de rotas será usado para compor as rotas da sua aplicação. Ele consiste basicamente no mecanismo para incluir as rotas na lista de possibilidades, o algoritmo de pesquisa (baseado em expressões regulares), facilitadores de sintaxe para criação otimizada de rotas e rotinas flexíveis de testes de transição entre rotas.
 
 ### Data
 Este pacote contém recursos que manipulam registros e coleções dispensando o uso de models como objetos de dados. Esta abordagem embora seja mais apropriada ao uso do model DataMapper também estará disponível no ActiveRecord.
