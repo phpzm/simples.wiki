@@ -1,0 +1,1 @@
+O namespace Kernel pode ser resumido como sendo o coração da aplicação, nele temos a classe App e a classe Container que estão envolvidas nos principais processos do ciclo de vida de uma requisição
