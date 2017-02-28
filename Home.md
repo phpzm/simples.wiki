@@ -4,6 +4,8 @@ O objetivo desse projeto é trazer uma alternativa simples e progressiva para o 
 
 O projeto é pequeno e consiste de apenas 7 (sete) grandes áreas:
 
+## Estrutura do projeto
+
 ### [Kernel](https://github.com/phpzm/simples/wiki/Kernel)
 Agrupa os principais handlers, é usado para acessar as configurações e resolução dos pedidos feitos a aplicação.
 
@@ -24,3 +26,5 @@ Normalmente acoplada aos models também é possível usar a camada de persistên
 
 ### [Template](https://github.com/phpzm/simples/wiki/Template)
 O namespace que agrupa os recursos relacionados a templates é obviamente simples, mas suporta layouts e seções ; )
+
+## [Por onde começar](https://github.com/phpzm/simples/wiki/Model)
